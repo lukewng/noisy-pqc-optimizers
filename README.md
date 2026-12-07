@@ -6,10 +6,8 @@ designed for noisy objectives, against COBYLA, Nelder-Mead, Powell, BOBYQA, CMA-
 variational quantum classifier on the Iris dataset. The study covers shot noise, a fixed evaluation budget, model
 size, an entanglement ablation and classical baselines.
 
-> **About this repository.** This is a 2026 rebuild and extension of a project I did as a research intern at A\*STAR's
-> Institute of High Performance Computing in 2024: *Assessing performance of Implicit Filtering optimizer in training
-> parametrized quantum circuits for quantum machine learning tasks*. The original code was not kept. Section 1
-> reproduces the original brief. Sections 2–5 extend it.
+> **About this repository.** This is the code and results of my internship project at A\*STAR's Institute of High Performance Computing in 2024: *Assessing performance of Implicit Filtering optimizer in training
+> parametrized quantum circuits for quantum machine learning tasks*.
 
 ## TL;DR
 

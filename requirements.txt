@@ -1,0 +1,11 @@
+# Tested with Python 3.13.
+numpy>=2.0,<2.4          # SQImFil 0.3.7 fails on NumPy >= 2.5 (removed array->scalar conversion)
+scipy==1.18.1
+scikit-quant==0.8.2      # ImFil (SQImFil 0.3.7), Py-BOBYQA 1.5.0
+cma==4.6.0               # CMA-ES
+scikit-learn==1.9.1      # Iris data and classical baselines
+pandas==3.1.2
+matplotlib==3.11.2
+tabulate==0.10.0         # markdown tables in analyze.py
+qibo==0.3.7              # reference simulator (tests and backend="qibo")
+pytest==9.2.0

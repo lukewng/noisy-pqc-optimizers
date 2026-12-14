@@ -2,7 +2,7 @@
 
 ImFil needs stencil noise to shrink faster than its step h. fixed shots don't, so it fits noise. fix: N(h) = ⌈(σ̂/τh)²(h₀/h)^δ⌉ shots per circuit, τ = 0.3, δ = 0.5 ([proof](docs/theory.md)). benchmarked on equal shot budgets.
 
-> original code from my A\*STAR IHPC internship
+> original code from my A\*STAR IHPC internship 
 
 ![](figures/noise_to_scale.png)
 
